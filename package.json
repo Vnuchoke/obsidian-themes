@@ -1,0 +1,13 @@
+{
+  "name": "vnuchoke-obsidian-themes",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Personal theme collection for Obsidian with Style Settings scheme switcher.",
+  "license": "MIT",
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "verify": "node scripts/verify.mjs",
+    "install:local": "node scripts/install-local.mjs"
+  }
+}

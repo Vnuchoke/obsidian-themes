@@ -1,0 +1,171 @@
+/* Scheme: Primer Dark */
+.theme-dark,
+body.vnuchoke-scheme-primer-dark.theme-dark {
+    color-scheme: dark;
+    --highlight-mix-blend-mode: lighten;
+    --mono-rgb-0: 13, 17, 23;
+    --mono-rgb-100: 240, 246, 252;
+    --rgb-hover: 145, 152, 161;
+
+    /* Updated Primer Dark Named Colors */
+    --color-red-rgb: 248, 81, 73;
+    --color-red: #ff7b72;
+    --color-orange-rgb: 255, 166, 87;
+    --color-orange: #ffa657;
+    --color-yellow-rgb: 210, 153, 34;
+    --color-yellow: #d29922;
+    --color-green-rgb: 63, 185, 80;
+    --color-green: #7ee787;
+    --color-cyan-rgb: 165, 214, 255;
+    --color-cyan: #a5d6ff;
+    --color-blue-rgb: 68, 147, 248;
+    --color-blue: #4493f8;
+    --color-purple-rgb: 210, 168, 255;
+    --color-purple: #d2a8ff;
+    --color-pink-rgb: 247, 120, 186;
+    --color-pink: #f778ba;
+
+    /* Updated Primer Dark Neutral Scale */
+    --color-base-00: #0d1117;
+    --color-base-05: #010409;
+    --color-base-10: #151b23;
+    --color-base-20: #151b23;
+    --color-base-25: #010409;
+    --color-base-30: #3d444d;
+    --color-base-35: #212830;
+    --color-base-40: #3d444d;
+    --color-base-50: #656c76;
+    --color-base-60: #656c76;
+    --color-base-70: #9198a1;
+    --color-base-100: #f0f6fc;
+
+    /* Accent (#4493f8 -> HSL 214, 93%, 62%) */
+    --accent-h: 214;
+    --accent-s: 93%;
+    --accent-l: 62%;
+    --accent-h-theme: 214;
+    --accent-s-theme: 93%;
+    --accent-l-theme: 62%;
+    --color-accent-hsl: var(--accent-h), var(--accent-s), var(--accent-l);
+    --color-accent: #4493f8;
+    --color-accent-1: #58a6ff;
+    --color-accent-2: #79c0ff;
+    --interactive-accent: #1f6feb;
+    --interactive-accent-hover: #4493f8;
+    --text-accent: #4493f8;
+    --text-accent-hover: #79c0ff;
+    --link-color: #4493f8;
+    --link-color-hover: #79c0ff;
+    --link-external-color: #4493f8;
+    --link-external-color-hover: #79c0ff;
+
+    /* Surfaces & Borders */
+    --background-primary: #0d1117;
+    --background-primary-alt: #151b23;
+    --background-secondary: #151b23;
+    --background-secondary-alt: #010409;
+    --background-modifier-hover: #262c36;
+    --background-modifier-active-hover: #2a313c;
+    --background-modifier-border: #3d444d;
+    --background-modifier-border-hover: #656c76;
+    --background-modifier-border-focus: #4493f8;
+    --background-modifier-error: #da3633;
+    --background-modifier-error-hover: #f85149;
+    --background-modifier-success: #238636;
+    --background-modifier-message: #151b23;
+    --background-modifier-form-field: #010409;
+    --background-modifier-box-shadow: rgba(1, 4, 9, 0.4);
+    --background-modifier-cover: rgba(1, 4, 9, 0.6);
+
+    /* Text & Selection */
+    --text-normal: #f0f6fc;
+    --text-muted: #9198a1;
+    --text-faint: #656c76;
+    --text-on-accent: #ffffff;
+    --text-error: #f85149;
+    --text-warning: #d29922;
+    --text-success: #3fb950;
+    --text-selection: #1f3461;
+    --text-highlight-bg: rgba(210, 153, 34, 0.3);
+    --text-highlight-bg-active: rgba(255, 166, 87, 0.4);
+
+    /* Buttons & Inputs */
+    --input-shadow: inset 0 0 0 1px #3d444d;
+    --input-shadow-hover: inset 0 0 0 1px #656c76;
+    --shadow-s: none;
+    --shadow-l: none;
+    --color-btn-primary-bg: #238636;
+    --color-btn-primary-hover-bg: #2ea043;
+
+    /* Headings */
+    --h-color-theme: #f0f6fc;
+    --h1-color-theme: #f0f6fc;
+    --h2-color-theme: #f0f6fc;
+    --h3-color-theme: #f0f6fc;
+    --h4-color-theme: #f0f6fc;
+    --h5-color-theme: #f0f6fc;
+    --h6-color-theme: #f0f6fc;
+
+    /* Inline code & Code blocks (Primer Dark PrettyLights) */
+    --inline-code-background: #212830;
+    --code-background: #151b23;
+    --code-normal: #f0f6fc;
+    --code-comment: #9198a1;
+    --code-function: #d2a8ff;
+    --code-important: #ffa657;
+    --code-keyword: #ff7b72;
+    --code-operator: #ff7b72;
+    --code-property: #79c0ff;
+    --code-punctuation: #f0f6fc;
+    --code-string: #a5d6ff;
+    --code-tag: #7ee787;
+    --code-value: #79c0ff;
+
+    /* Tables (fixes popout window font-size inheritance — Issue #25) */
+    --table-text-size: var(--font-text-size);
+    --table-header-size: var(--font-text-size);
+    --table-border-color: #3d444d;
+    --table-header-background: #151b23;
+    --table-header-color: #f0f6fc;
+    --table-row-alt-background: #151b23;
+    --table-row-background-hover: #262c36;
+
+    /* Callouts, Properties, Canvas, Bases (Obsidian 1.8 - 1.13+) */
+    --metadata-background: #151b23;
+    --metadata-border-color: #3d444d;
+    --metadata-label-text-color: #9198a1;
+    --metadata-input-text-color: #f0f6fc;
+    --metadata-input-background-active: #212830;
+    --canvas-background: #0d1117;
+    --canvas-dot-pattern: #2f3742;
+    --canvas-card-label-color: #9198a1;
+    --bases-header-border-width: 1px;
+    --bases-table-header-background: #151b23;
+    --bases-table-header-color: #b7bdc8;
+    --bases-table-cell-background-active: #12243e;
+    --bases-table-border-color: #3d444d;
+
+    /* Kanban colors */
+    --kanban-background: #0d1117;
+    --kanban-lane-background: #010409;
+    --kanban-item-background: #151b23;
+    --kanban-lane-border: #212830;
+    --kanban-lane-count: #212830;
+    --kanban-options-btn: #3d444d;
+
+    --background-modifier-hover-alpha: 0.14;
+}
+
+.is-mobile.theme-dark,
+body.vnuchoke-scheme-primer-dark.is-mobile.theme-dark {
+    --color-base-00: #0d1117;
+    --color-base-10: #151b23;
+    --color-base-20: #151b23;
+    --tag-background: rgba(31, 111, 235, 0.2);
+    --modal-background: #151b23;
+    --search-result-background: #151b23;
+    --background-modifier-form-field: #010409;
+    --background-modifier-cover: rgba(1, 4, 9, 0.65);
+    --background-modifier-hover: #262c36;
+    --settings-home-background: #0d1117;
+}
