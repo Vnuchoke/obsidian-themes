@@ -1015,3 +1015,37 @@ kbd {
 .bases-table tbody td {
     border-color: #2f3742;
 }
+
+/* Transparent PNG support & automatic dark-mode inversion for B&W figures */
+.markdown-rendered img,
+.markdown-source-view img,
+.image-embed img,
+.image-container img {
+    background-color: transparent;
+}
+
+body.theme-dark:not(.image-dark-invert-disable) :is(
+    img[src*="/fig-"],
+    img[src*="%2Ffig-"],
+    img[src*=".bw.png"],
+    img[src*="-bw.png"],
+    img[src*="#invert"],
+    img[alt*="invert"],
+    .image-embed[src*="/fig-"] img,
+    .image-embed[src^="fig-"] img,
+    .image-embed[src*=".bw.png"] img,
+    .image-embed[src*="-bw.png"] img,
+    .image-embed[src*="#invert"] img,
+    .image-embed[alt*="invert"] img
+) {
+    filter: invert(0.94) hue-rotate(180deg);
+}
+
+body.theme-dark:not(.image-dark-invert-disable) :is(
+    img[src*="#no-invert"],
+    img[alt*="no-invert"],
+    .image-embed[src*="#no-invert"] img,
+    .image-embed[alt*="no-invert"] img
+) {
+    filter: none;
+}

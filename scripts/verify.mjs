@@ -35,6 +35,8 @@ check(css.includes('.theme-dark'), 'theme.css defines .theme-dark');
 check(css.includes('kbd {'), 'theme.css includes <kbd> styling');
 check(css.includes('--table-text-size: var(--font-text-size)'), 'theme.css includes popout table font-size fix');
 check(css.includes('.markdown-rendered h1') && css.includes('.HyperMD-header-1'), 'theme.css enables H1/H2 underline by default');
+check(css.includes('image-dark-invert-disable'), 'theme.css includes dark-mode image inversion toggle');
+check(css.includes('filter: invert(0.94) hue-rotate(180deg)'), 'theme.css includes dark-mode B&W image inversion rule');
 
 console.log('\n================================');
 if (errors.length === 0) {

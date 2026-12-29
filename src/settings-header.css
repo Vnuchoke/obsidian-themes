@@ -36,4 +36,10 @@ settings:
         description: Remove border radius on callouts
         type: class-toggle
         default: false
+    -
+        id: image-dark-invert-disable
+        title: Disable dark-mode B&W image inversion
+        description: Automatically invert B&W book figures (fig-*, *.bw.png) in Dark Mode; add #no-invert or |no-invert to opt out per image
+        type: class-toggle
+        default: false
 */
